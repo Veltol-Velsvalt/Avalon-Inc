@@ -34,4 +34,4 @@ O HTML inclui noindex e nofollow. Não bloqueie o rastreamento via robots.txt, p
 
 ## Estado inicial
 
-Áreas de interesse são apresentadas como planejadas, sem alegar conquistas no RP. Nenhum projeto ou produto é apresentado. Textos, frase do fundador, logo e ilustração são propostas editáveis, não elementos aprovados pela staff. Nenhuma venda, formulário ou coleta de dados está implementada.
+Áreas de interesse são apresentadas como planejadas, sem alegar conquistas no RP. Nenhum projeto ou produto é apresentado. Textos, frase da fundadora, logo e ilustração são propostas editáveis, não elementos aprovados pela staff. Nenhuma venda, formulário ou coleta de dados está implementada.
